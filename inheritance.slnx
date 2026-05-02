@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="inheritance/inheritance.vcxproj" Id="1082960a-af81-4cbb-a97f-7565632c4425" />
+</Solution>
